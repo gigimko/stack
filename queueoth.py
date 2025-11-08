@@ -2,6 +2,8 @@ class Queue():
     def __init__(self, size):
         self.size = size
         self.queue = []
+    def __str__(self):
+        return str(self.queue);
     def enqueue(self, val):
         if len(self.queue) > self.size:
             raise ValueError("Queue exceeded size")
@@ -19,7 +21,7 @@ class Queue():
 
 
 thing = Queue(30)
-print(thing.getQueue())
+print(thing)
 thing.enqueue(328)
 thing.enqueue(3328)
 thing.enqueue(3258)
@@ -28,4 +30,4 @@ print(thing.rear())
 thing.dequeue()
 print(thing.front())
 print(thing.rear())
-print(thing.getQueue())
+print(thing)
