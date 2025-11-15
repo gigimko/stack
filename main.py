@@ -13,10 +13,3 @@ class Stack():
     def top(self):
         return self.stack[-1]
 
-mystack = Stack(4)
-mystack.push(3)
-mystack.push(33)
-mystack.push(32)
-print(mystack.top())
-mystack.pop()
-print(mystack.top())
